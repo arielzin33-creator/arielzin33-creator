@@ -3,22 +3,22 @@
 </h1>
 
 <h2 align="center">
-  <img src="https://komarev.com/ghpvc/?username=arielzin33-creator&color=7c5cff&style=for-the-badge" alt="Profile Views" style="height:21px;">
+  <img src="https://komarev.com/ghpvc/?username=arielzinger123&color=7c5cff&style=for-the-badge" alt="Profile Views" style="height:21px;">
   Technical Project Manager · AI &nbsp;|&nbsp; 6+ yrs project management &amp; operations &nbsp;|&nbsp; 4+ yrs product development &nbsp;|&nbsp; Full-stack proficiency
-  <a href="https://arielzin33-creator.github.io">
+  <a href="https://arielzinger123.github.io">
     <img src="https://img.shields.io/badge/Portfolio-543DE0?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" style="height:22px;">
   </a>
 </h2>
 
 <div align="center">
-  <img alt="GitHub" width="700" src="https://raw.githubusercontent.com/arielzin33-creator/arielzin33-creator/main/assets/github-banner.png" />
+  <img alt="GitHub" width="700" src="https://raw.githubusercontent.com/arielzinger123/arielzinger123/main/assets/github-banner.png" />
 </div>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/ariel-zinger-1067936b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:arielzinger123@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://https://medium.com/@arielzinger"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-  <a href="https://arielzin33-creator.github.io/assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-22d3ee?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
+  <a href="https://arielzinger123.github.io/assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-22d3ee?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
 </div>
 
 ---
@@ -38,7 +38,7 @@ software and AI work at specification level — not just track it.
 - 📋 &nbsp;Spec-first delivery: **MRD / PRD**, architecture docs, stage gates, risk controls, QA sign-off
 - 🎓 &nbsp;**Product Management** certificate (Technion) · **Full-Stack &amp; AI Development Bootcamp**
 - 🤖 &nbsp;Hands-on with **LangChain, LangGraph and MCP**, and directing AI-assisted development
-- 📫 &nbsp;Reach me at **arielzin33@gmail.com**
+- 📫 &nbsp;Reach me at **arielzinger123@gmail.com**
 
 ---
 
@@ -47,10 +47,10 @@ software and AI work at specification level — not just track it.
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arielzin33-creator)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arielzinger123)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ariel-zinger-1067936b/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@arielzin33)
-[![Portfolio](https://img.shields.io/badge/Portfolio-543DE0?style=for-the-badge&logo=About.me&logoColor=white)](https://arielzin33-creator.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-543DE0?style=for-the-badge&logo=About.me&logoColor=white)](https://arielzinger123.github.io)
 
 </details>
 
@@ -104,7 +104,7 @@ software and AI work at specification level — not just track it.
 - Owned the architecture and documentation set from a blank page to
   pilot-readiness: Software Architecture Document, PRD, design system, market
   sizing, competitive analysis, and a DPIA/GDPR assessment built into scope from day one.
-- 🔒 Private repo, ongoing · **[Case study](https://arielzin33-creator.github.io/#project-4)**
+- 🔒 Private repo, ongoing · **[Case study](https://arielzinger123.github.io/#project-4)**
 
 #### biz2code
 
@@ -115,7 +115,7 @@ software and AI work at specification level — not just track it.
   Plan — with a deterministic calculation layer that keeps invented numbers out.
 - Solo, end to end: product definition, gate rules and delivery. The key decision
   was making approvals enforced exit criteria, not advisory.
-- **[Repository](https://github.com/arielzin33-creator/biz2code-v3)** · **[Case study](https://arielzin33-creator.github.io/#project-2)**
+- **[Repository](https://github.com/arielzinger123/biz2code-v3)** · **[Case study](https://arielzinger123.github.io/#project-2)**
 
 #### CirqHub — *Hackathon, 2026, 4-day delivery*
 
@@ -128,7 +128,7 @@ software and AI work at specification level — not just track it.
 - Built risk controls into the spec — deterministic calculations separate from
   LLM text, an allow-list of 12 data sources, hard-coded food-safety rules —
   then ran QA against the spec before sign-off.
-- **[Live demo](https://cirqhub.base44.app)** · **[PM case study repo](https://github.com/arielzin33-creator/cirqhub)** · **[Case study](https://arielzin33-creator.github.io/#project-1)**
+- **[Live demo](https://cirqhub.base44.app)** · **[PM case study repo](https://github.com/arielzinger123/cirqhub)** · **[Case study](https://arielzinger123.github.io/#project-1)**
 
 #### TrueTap
 
@@ -139,7 +139,7 @@ software and AI work at specification level — not just track it.
 - Sole founder: framed the exact problem class, set hard constraints up front
   (client-side only, minimal permissions), and made the explicit risk call on
   what counts as "suspicious enough to neutralize" — then directed the AI-assisted build.
-- **[Repository](https://github.com/arielzin33-creator/truetap)** · **[Case study](https://arielzin33-creator.github.io/#project-5)**
+- **[Repository](https://github.com/arielzinger123/truetap)** · **[Case study](https://arielzinger123.github.io/#project-5)**
 
 #### Mythic Atlas
 
@@ -148,7 +148,7 @@ software and AI work at specification level — not just track it.
 - An interactive browser-based map overlaying real-world geography with
   mythological kingdoms, gods and creatures — a deliberately fixed scope,
   delivered complete.
-- **[PM case study repo](https://github.com/arielzin33-creator/mythic-atlas)** · **[Case study](https://arielzin33-creator.github.io/#project-3)**
+- **[PM case study repo](https://github.com/arielzinger123/mythic-atlas)** · **[Case study](https://arielzinger123.github.io/#project-3)**
 
 </details>
 
