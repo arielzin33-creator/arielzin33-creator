@@ -139,7 +139,7 @@ software and AI work at specification level — not just track it.
 - Sole founder: framed the exact problem class, set hard constraints up front
   (client-side only, minimal permissions), and made the explicit risk call on
   what counts as "suspicious enough to neutralize" — then directed the AI-assisted build.
-- **[Repository](https://github.com/arielzinger123/truetap)** · **[Case study](https://arielzinger123.github.io/#project-5)**
+- **[Website](https://arielzinger123.github.io/truetap-site/)** · **[Case study](https://arielzinger123.github.io/#project-5)**
 
 #### Mythic Atlas
 
