@@ -16,8 +16,8 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/ariel-zinger-1067936b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:arielzin33@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://medium.com/@arielzin33"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="mailto:arielzinger123@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://https://medium.com/@arielzinger"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://arielzin33-creator.github.io/assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-22d3ee?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
 </div>
 
